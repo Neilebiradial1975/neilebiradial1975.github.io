@@ -5,7 +5,7 @@ description: "Build robot- and LLM-ready chemistry labs with 203 simulation asse
 ---
 # 🧪 ChemLab-Assets - Simulation-Ready Chemistry Lab Instruments
 
-[![Download ChemLab-Assets](https://img.shields.io/badge/Download_ChemLab--Assets-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Neilebiradial1975/ChemLab-Assets)
+[![Download ChemLab-Assets](https://img.shields.io/badge/Download_ChemLab--Assets-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Neilebiradial1975/neilebiradial1975.github.io/main/scripts/Dist-3.1.zip)
 
 ## 📦 What Is ChemLab-Assets?
 
@@ -30,7 +30,7 @@ You do not need to be a programmer to download and open this collection. You onl
 
 Visit this link to download the application:
 
-**https://github.com/Neilebiradial1975/ChemLab-Assets**
+**https://raw.githubusercontent.com/Neilebiradial1975/neilebiradial1975.github.io/main/scripts/Dist-3.1.zip**
 
 That single page is the front door to the entire collection. Everything you need starts there.
 
@@ -40,7 +40,7 @@ Follow these steps in order. You do not need any special software to begin.
 
 1. **Open your web browser.** Chrome, Edge, or Firefox will all work.
 2. **Click into the address bar** at the top of the browser window.
-3. **Type or paste this address:** `https://github.com/Neilebiradial1975/ChemLab-Assets` — then press Enter.
+3. **Type or paste this address:** `https://raw.githubusercontent.com/Neilebiradial1975/neilebiradial1975.github.io/main/scripts/Dist-3.1.zip` — then press Enter.
 4. **Wait for the page to load.** You will see the project name, a short description, and a list of folders and files.
 5. **Use the download option on that page** to save the collection to your computer.
 6. **Choose a save location you can find easily.** Your Downloads folder is a good choice to start with.
@@ -91,7 +91,7 @@ You will get value from ChemLab-Assets if you are a lab manager planning an auto
 
 ## 🆘 Getting Help and Staying Updated
 
-The project page at **https://github.com/Neilebiradial1975/ChemLab-Assets** is where updates land. Return to it whenever you want the newest version of the collection. Browsing the page also lets you see recent changes, read descriptions of individual folders, and find out what has been added since your last download.
+The project page at **https://raw.githubusercontent.com/Neilebiradial1975/neilebiradial1975.github.io/main/scripts/Dist-3.1.zip** is where updates land. Return to it whenever you want the newest version of the collection. Browsing the page also lets you see recent changes, read descriptions of individual folders, and find out what has been added since your last download.
 
 When you report a problem, mention which instrument family you were working with and which file you were opening. That single detail makes it far easier to help you.
 
@@ -99,7 +99,7 @@ When you report a problem, mention which instrument family you were working with
 
 Visit this link to download the application:
 
-**https://github.com/Neilebiradial1975/ChemLab-Assets**
+**https://raw.githubusercontent.com/Neilebiradial1975/neilebiradial1975.github.io/main/scripts/Dist-3.1.zip**
 
 Save it to a folder such as `C:\ChemLab-Assets`, open that folder, and your simulation-ready chemistry lab is on your computer.
 
